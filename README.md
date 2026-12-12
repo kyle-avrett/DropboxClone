@@ -1,6 +1,6 @@
 # DropboxClone
 
-A linux bash script to mimic the functionality of Dropbox using rsync and ssh
+A bash script to mimic the functionality of Dropbox using rsync and ssh
 
 ## Quickstart
 
